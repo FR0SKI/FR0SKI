@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hey, I'm Jon 👋
 
-<!--
-**FR0SKI/FR0SKI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science student at the University of Oslo (UiO) 🇳🇴
 
-Here are some ideas to get you started:
+Passionate about software engineering, artificial intelligence,
+and cybersecurity. I enjoy understanding how things work under
+the hood and turning ideas into real projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Currently working on
+
+- 🐍 Strengthening my Python and OOP fundamentals
+- 🧩 Practicing algorithms and data structures through LeetCode
+- 💻 Building personal projects and developing my portfolio
+- ☕ Preparing to learn Java
+
+
+## 🌐 Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/jon-shehu-6922b5379/) • [LeetCode](https://leetcode.com/u/FR0SK/)
+
+
+> Always learning, always building. 🚀
